@@ -20,6 +20,9 @@ describe("BE Team Members Domain (FR-05)", () => {
     for (const member of result.members) {
       expect(member.role).toBe(role);
       expect(member.contactLinks.email).toBe("tranledangkhoa75@gmail.com");
+      expect(member.featuredProjects).toContain(
+        "Profile website giới thiệu Team",
+      );
     }
   });
 

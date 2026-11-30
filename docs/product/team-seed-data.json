@@ -14,7 +14,7 @@
       "skills": ["Product Strategy", "Agile/Scrum", "Roadmapping", "Stakeholder Management"],
       "experience": "4+ năm quản lý sản phẩm web và hệ thống SaaS B2B.",
       "featuredProjects": [
-        "Website giới thiệu Team MVP",
+        "Profile website giới thiệu Team",
         "Nền tảng quản lý đơn hàng đa kênh"
       ],
       "contactLinks": {
@@ -32,7 +32,7 @@
       "skills": ["Requirements Analysis", "SRS/PRD", "BPMN", "User Stories", "UAT"],
       "experience": "3+ năm phân tích nghiệp vụ cho các dự án web portal và fintech.",
       "featuredProjects": [
-        "Chuẩn hóa SRS Team Website",
+        "Profile website giới thiệu Team",
         "Hệ thống cổng thông tin đối tác"
       ],
       "contactLinks": {
@@ -50,7 +50,7 @@
       "skills": ["React", "TypeScript", "Next.js", "Tailwind CSS", "Responsive UI"],
       "experience": "3+ năm xây dựng SPA/SSR với React và TypeScript.",
       "featuredProjects": [
-        "Team Showcase UI",
+        "Profile website giới thiệu Team",
         "Design System nội bộ"
       ],
       "contactLinks": {
@@ -68,7 +68,7 @@
       "skills": ["Node.js", "TypeScript", "PostgreSQL", "REST API", "Docker"],
       "experience": "4+ năm phát triển API và dịch vụ backend hiệu năng cao.",
       "featuredProjects": [
-        "Team Members REST API",
+        "Profile website giới thiệu Team",
         "Dịch vụ xác thực & quản lý hồ sơ"
       ],
       "contactLinks": {

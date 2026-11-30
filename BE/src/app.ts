@@ -1,7 +1,7 @@
 import cors from "cors";
 import express, { type Request, type Response } from "express";
-import { getMemberById, listMembers } from "./members.js";
-import { RoleSchema } from "./schemas.js";
+import { getMemberById, getTeamDataset, listMembers } from "./members.js";
+import { ROLES, RoleSchema } from "./schemas.js";
 
 export function createApp() {
   const app = express();
@@ -10,6 +10,15 @@ export function createApp() {
 
   app.get("/health", (_req: Request, res: Response) => {
     res.status(200).json({ status: "ok" });
+  });
+
+  app.get("/api/team", (_req: Request, res: Response) => {
+    const dataset = getTeamDataset();
+    res.status(200).json({
+      team: dataset.team,
+      totalMembers: dataset.members.length,
+      roles: ROLES,
+    });
   });
 
   app.get("/api/members", (req: Request, res: Response) => {

@@ -30,6 +30,19 @@ describe("BE REST API Contract", () => {
     expect(await res.json()).toEqual({ status: "ok" });
   });
 
+  it("GET /api/team returns team overview and role summary", async () => {
+    const res = await fetch(`${baseUrl}/api/team`);
+    expect(res.status).toBe(200);
+    const body = (await res.json()) as {
+      team: { name: string };
+      totalMembers: number;
+      roles: string[];
+    };
+    expect(body.team.name).toBe("Core Product & Engineering Team");
+    expect(body.totalMembers).toBe(4);
+    expect(body.roles).toEqual(["PM", "BA", "FE", "BE"]);
+  });
+
   it("GET /api/members returns all 4 members", async () => {
     const res = await fetch(`${baseUrl}/api/members`);
     expect(res.status).toBe(200);
