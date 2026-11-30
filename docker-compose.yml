@@ -1,0 +1,22 @@
+services:
+  be:
+    build:
+      context: .
+      dockerfile: BE/Dockerfile
+    ports:
+      - "4000:4000"
+    environment:
+      - PORT=4000
+
+  fe:
+    build:
+      context: .
+      dockerfile: FE/Dockerfile
+      args:
+        BACKEND_URL: http://be:4000
+    ports:
+      - "3000:3000"
+    environment:
+      - BACKEND_URL=http://be:4000
+    depends_on:
+      - be

@@ -5,14 +5,21 @@ import {
   type Role,
   type TeamDataset,
   TeamDatasetSchema,
-} from "./schemas";
+} from "./schemas.js";
 
-const SEED_DATA_PATH = path.join(
-  process.cwd(),
-  "docs",
-  "product",
-  "team-seed-data.json",
-);
+function resolveSeedDataPath(): string {
+  if (process.env.SEED_DATA_PATH) {
+    return process.env.SEED_DATA_PATH;
+  }
+  const fromModule = path.resolve(
+    import.meta.dirname,
+    "../../docs/product/team-seed-data.json",
+  );
+  if (fs.existsSync(fromModule)) {
+    return fromModule;
+  }
+  return path.resolve(process.cwd(), "docs/product/team-seed-data.json");
+}
 
 let cachedDataset: TeamDataset | null = null;
 
@@ -24,7 +31,7 @@ export function getTeamDataset(): TeamDataset {
     return cachedDataset;
   }
 
-  const raw = fs.readFileSync(SEED_DATA_PATH, "utf-8");
+  const raw = fs.readFileSync(resolveSeedDataPath(), "utf-8");
   const parsedJson: unknown = JSON.parse(raw);
   cachedDataset = TeamDatasetSchema.parse(parsedJson);
   return cachedDataset;

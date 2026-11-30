@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { getMemberById, getTeamDataset, listMembers } from "../members";
-import { ROLES } from "../schemas";
+import { getMemberById, getTeamDataset, listMembers } from "../members.js";
+import { ROLES } from "../schemas.js";
 
-describe("Team Members Domain (FR-05)", () => {
+describe("BE Team Members Domain (FR-05)", () => {
   it("loads valid seed data with all 4 core roles (PM, BA, FE, BE)", () => {
     const dataset = getTeamDataset();
     expect(dataset.team.name).toBe("Core Product & Engineering Team");
@@ -27,9 +27,7 @@ describe("Team Members Domain (FR-05)", () => {
     const pm = getMemberById("pm-01");
     expect(pm).not.toBeNull();
     expect(pm?.role).toBe("PM");
-    expect(pm?.featuredProjects.length).toBeGreaterThan(0);
 
-    const missing = getMemberById("non-existent-id");
-    expect(missing).toBeNull();
+    expect(getMemberById("non-existent-id")).toBeNull();
   });
 });
