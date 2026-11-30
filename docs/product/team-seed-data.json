@@ -1,0 +1,81 @@
+{
+  "team": {
+    "name": "Core Product & Engineering Team",
+    "slogan": "Build fast, ship clean, solve real user problems.",
+    "description": "Đội ngũ 4 thành viên chuyên trách từ định hình sản phẩm, phân tích nghiệp vụ đến phát triển giao diện và hệ thống backend."
+  },
+  "members": [
+    {
+      "id": "pm-01",
+      "fullName": "Nguyễn Minh Anh",
+      "role": "PM",
+      "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=MinhAnhPM",
+      "bio": "Product/Project Manager điều phối lộ trình sản phẩm, chốt phạm vi MVP và kết nối Stakeholder với đội kỹ thuật.",
+      "skills": ["Product Strategy", "Agile/Scrum", "Roadmapping", "Stakeholder Management"],
+      "experience": "4+ năm quản lý sản phẩm web và hệ thống SaaS B2B.",
+      "featuredProjects": [
+        "Website giới thiệu Team MVP",
+        "Nền tảng quản lý đơn hàng đa kênh"
+      ],
+      "contactLinks": {
+        "email": "tranledangkhoa75@gmail.com",
+        "linkedin": "https://linkedin.com/in/pm-team-member",
+        "github": "https://github.com/khoatrandayyy"
+      }
+    },
+    {
+      "id": "ba-01",
+      "fullName": "Trần Thảo Vy",
+      "role": "BA",
+      "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=ThaoVyBA",
+      "bio": "Business Analyst chuyển hóa nhu cầu nghiệp vụ thành SRS, User Story và bộ Acceptance Criteria rõ ràng, kiểm thử được.",
+      "skills": ["Requirements Analysis", "SRS/PRD", "BPMN", "User Stories", "UAT"],
+      "experience": "3+ năm phân tích nghiệp vụ cho các dự án web portal và fintech.",
+      "featuredProjects": [
+        "Chuẩn hóa SRS Team Website",
+        "Hệ thống cổng thông tin đối tác"
+      ],
+      "contactLinks": {
+        "email": "tranledangkhoa75@gmail.com",
+        "linkedin": "https://linkedin.com/in/ba-team-member",
+        "github": "https://github.com/khoatrandayyy"
+      }
+    },
+    {
+      "id": "fe-01",
+      "fullName": "Lê Hoàng Nam",
+      "role": "FE",
+      "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=HoangNamFE",
+      "bio": "Frontend Developer tập trung vào trải nghiệm người dùng, giao diện sạch, responsive và tối ưu hiệu năng tải trang.",
+      "skills": ["React", "TypeScript", "Next.js", "Tailwind CSS", "Responsive UI"],
+      "experience": "3+ năm xây dựng SPA/SSR với React và TypeScript.",
+      "featuredProjects": [
+        "Team Showcase UI",
+        "Design System nội bộ"
+      ],
+      "contactLinks": {
+        "email": "tranledangkhoa75@gmail.com",
+        "linkedin": "https://linkedin.com/in/fe-team-member",
+        "github": "https://github.com/khoatrandayyy"
+      }
+    },
+    {
+      "id": "be-01",
+      "fullName": "Phạm Quốc Bảo",
+      "role": "BE",
+      "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=QuocBaoBE",
+      "bio": "Backend Developer thiết kế cấu trúc dữ liệu, RESTful API ổn định và đảm bảo tính toàn vẹn dữ liệu cho hệ thống.",
+      "skills": ["Node.js", "TypeScript", "PostgreSQL", "REST API", "Docker"],
+      "experience": "4+ năm phát triển API và dịch vụ backend hiệu năng cao.",
+      "featuredProjects": [
+        "Team Members REST API",
+        "Dịch vụ xác thực & quản lý hồ sơ"
+      ],
+      "contactLinks": {
+        "email": "tranledangkhoa75@gmail.com",
+        "linkedin": "https://linkedin.com/in/be-team-member",
+        "github": "https://github.com/khoatrandayyy"
+      }
+    }
+  ]
+}
